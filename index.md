@@ -2,6 +2,8 @@
 
 **Katie Brown & Sanjana Gopalswamy**
 
+### Agent Repository: https://github.com/sgopal08/590_agents
+
 ## Research Question
 
 How does adaptive multi-agent collaboration, in which a coding agent dynamically recruits additional agents based on task requirements, compare to fixed multi-agent collaboration in terms of reasoning ability, output quality, accuracy, and token efficiency across various coding tasks?
